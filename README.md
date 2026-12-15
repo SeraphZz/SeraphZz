@@ -34,16 +34,10 @@ n8n · Claude Code · Prompt Engineering · RAG · Generative AI
 
 Visual Basic · .NET Framework · MariaDB
 
-## Most Used Languages
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SeraphZz&layout=compact&theme=tokyonight&hide_border=true)
 
-*Language distribution across my public GitHub repositories. This is not a measure of proficiency.*
 
 ## Featured Projects
-
-- **ClinicFlow** — Medical clinic management system built with Flask, React, and SQLite.
-- **Doce Gestão** — Store management system with authentication, role-based access control, and CRUD operations.
 - [Gesture-Based PC Control](https://github.com/SeraphZz/cv-controle-do-pc) — Control your computer using hand gestures and computer vision.
 - [Finger Counting](https://github.com/SeraphZz/Vis-o-computacional---contagem-de-dedos) — Finger counting using Python, OpenCV, and MediaPipe.
 - [Registration System](https://github.com/SeraphZz/sistema-desktop-TCC) — Desktop registration system developed with C# and MySQL.
