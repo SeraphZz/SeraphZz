@@ -2,9 +2,6 @@
 
 <img src="2026-08-28-hey-i-m-augusto- (1).gif" alt="Hey, I'm Augusto!" width="500" />
 
-**Software Engineering student | Aspiring Software Engineer & AI Engineer**
-
-Based in Brazil.
 
 I'm passionate about software engineering, backend development, automation, and artificial intelligence. I enjoy designing and building practical solutions, exploring new technologies, and turning ideas into functional applications.
 
@@ -26,7 +23,7 @@ Currently focused on software architecture, full-stack development, AI-powered a
 
 **Tools & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux" />
 
 **AI & Automation**
 
