@@ -34,7 +34,7 @@ n8n · Claude Code · Prompt Engineering · RAG · Generative AI
 
 Visual Basic · .NET Framework · MariaDB
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SeraphZz&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SeraphZz&layout=donut&theme=tokyonight&langs_count=8&card_width=450&hide_border=true)
 
 
 ## Featured Projects
