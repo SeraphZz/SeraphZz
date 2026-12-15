@@ -34,8 +34,14 @@ n8n · Claude Code · Prompt Engineering · RAG · Generative AI
 
 Visual Basic · .NET Framework · MariaDB
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SeraphZz&layout=donut&theme=tokyonight&langs_count=8&card_width=250&hide_border=false)
+## Most Used Languages
 
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SeraphZz&layout=donut&theme=tokyonight&langs_count=8&hide_border=false"
+    alt="Most Used Languages"
+  />
+</div>
 
 ## Featured Projects
 - [Gesture-Based PC Control](https://github.com/SeraphZz/cv-controle-do-pc) — Control your computer using hand gestures and computer vision.
